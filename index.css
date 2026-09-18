@@ -1,0 +1,32 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body {
+    background:linear-gradient(135deg,rgba(97, 23, 23, 0.377),rgba(41, 27, 27, 0.678)) ;
+}
+
+header {
+    align-items: center;
+    text-decoration: none;
+    line-height:center;
+}
+span {
+    background-color: rgba(75, 30, 107, 0.603);
+}
+.form-group {
+    background-color: rgb(100, 124, 145);
+}
+button:hover {
+    transition: 0.6s;
+    transform: translate(4px);
+}
+form {
+    display: block;
+}
+label {
+    color: yellow
+    ;
+}
